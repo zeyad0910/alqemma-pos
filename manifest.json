@@ -1,0 +1,11 @@
+{
+  "name": "مستودع القمة للأسمنت",
+  "short_name": "القمة للأسمنت",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111318",
+  "theme_color": "#111318",
+  "dir": "rtl",
+  "lang": "ar"
+}
